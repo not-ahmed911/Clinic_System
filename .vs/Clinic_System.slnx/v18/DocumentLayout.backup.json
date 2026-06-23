@@ -1,0 +1,1665 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\custom_login\\controllers\\patientuicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|solutionrelative:custom_login\\controllers\\patientuicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\custom_login\\views\\patientui\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|solutionrelative:custom_login\\views\\patientui\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\custom_login\\viewmodels\\updateprofileviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|solutionrelative:custom_login\\viewmodels\\updateprofileviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\custom_login\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|solutionrelative:custom_login\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.bll\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|solutionrelative:clinic_system.bll\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\custom_login\\controllers\\doctorsuicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|solutionrelative:custom_login\\controllers\\doctorsuicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.bll\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|solutionrelative:clinic_system.bll\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\custom_login\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|solutionrelative:custom_login\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\custom_login\\viewmodels\\changeemailviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|solutionrelative:custom_login\\viewmodels\\changeemailviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\custom_login\\viewmodels\\changepasswordvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|solutionrelative:custom_login\\viewmodels\\changepasswordvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.bll\\interfaces\\ipatientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|solutionrelative:clinic_system.bll\\interfaces\\ipatientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.bll\\services\\patientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|solutionrelative:clinic_system.bll\\services\\patientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\custom_login\\viewmodels\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|solutionrelative:custom_login\\viewmodels\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.bll\\services\\paymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|solutionrelative:clinic_system.bll\\services\\paymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.bll\\dtos\\common\\response.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|solutionrelative:clinic_system.bll\\dtos\\common\\response.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.dal\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|solutionrelative:clinic_system.dal\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.bll\\services\\reviewservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|solutionrelative:clinic_system.bll\\services\\reviewservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.bll\\services\\emailtemplateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|solutionrelative:clinic_system.bll\\services\\emailtemplateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.bll\\services\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|solutionrelative:clinic_system.bll\\services\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.bll\\services\\doctorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|solutionrelative:clinic_system.bll\\services\\doctorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.bll\\interfaces\\ipaymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|solutionrelative:clinic_system.bll\\interfaces\\ipaymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.bll\\interfaces\\iemailtemplateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|solutionrelative:clinic_system.bll\\interfaces\\iemailtemplateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.bll\\dtos\\profiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|solutionrelative:clinic_system.bll\\dtos\\profiledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.dal\\enums\\appointmentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|solutionrelative:clinic_system.dal\\enums\\appointmentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\custom_login\\views\\patientui\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|solutionrelative:custom_login\\views\\patientui\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.bll\\services\\appointmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|solutionrelative:clinic_system.bll\\services\\appointmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.bll\\dtos\\common\\paginationparameters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|solutionrelative:clinic_system.bll\\dtos\\common\\paginationparameters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\custom_login\\views\\shared\\_patientlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|solutionrelative:custom_login\\views\\shared\\_patientlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.bll\\dtos\\common\\pagedresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|solutionrelative:clinic_system.bll\\dtos\\common\\pagedresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.bll\\dtos\\appointmentdtos\\appointmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|solutionrelative:clinic_system.bll\\dtos\\appointmentdtos\\appointmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.bll\\interfaces\\iappointmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|solutionrelative:clinic_system.bll\\interfaces\\iappointmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\custom_login\\views\\shared\\_accountnavbar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|solutionrelative:custom_login\\views\\shared\\_accountnavbar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\custom_login\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|solutionrelative:custom_login\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.bll\\interfaces\\idepartmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|solutionrelative:clinic_system.bll\\interfaces\\idepartmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.bll\\services\\stripepaymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|solutionrelative:clinic_system.bll\\services\\stripepaymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.bll\\interfaces\\istripepaymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|solutionrelative:clinic_system.bll\\interfaces\\istripepaymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\custom_login\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|solutionrelative:custom_login\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\custom_login\\views\\paymentui\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|solutionrelative:custom_login\\views\\paymentui\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\custom_login\\controllers\\paymentuicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|solutionrelative:custom_login\\controllers\\paymentuicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\custom_login\\views\\paymentui\\fail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|solutionrelative:custom_login\\views\\paymentui\\fail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.dal\\entities\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|solutionrelative:clinic_system.dal\\entities\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.bll\\dtos\\authdtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|solutionrelative:clinic_system.bll\\dtos\\authdtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\custom_login\\controllers\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|solutionrelative:custom_login\\controllers\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.dal\\repositories\\implementation\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|solutionrelative:clinic_system.dal\\repositories\\implementation\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.dal\\repositories\\implementation\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|solutionrelative:clinic_system.dal\\repositories\\implementation\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.dal\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|solutionrelative:clinic_system.dal\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.dal\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|solutionrelative:clinic_system.dal\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.dal\\entities\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|solutionrelative:clinic_system.dal\\entities\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.dal\\entities\\schedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|solutionrelative:clinic_system.dal\\entities\\schedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\custom_login\\views\\doctorsui\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|solutionrelative:custom_login\\views\\doctorsui\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.dal\\entities\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|solutionrelative:clinic_system.dal\\entities\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.dal\\entities\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|solutionrelative:clinic_system.dal\\entities\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.dal\\enums\\paymentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|solutionrelative:clinic_system.dal\\enums\\paymentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.bll\\dtos\\doctordtos\\doctordetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|solutionrelative:clinic_system.bll\\dtos\\doctordtos\\doctordetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.bll\\interfaces\\idoctorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|solutionrelative:clinic_system.bll\\interfaces\\idoctorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.dal\\enums\\schedulestatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|solutionrelative:clinic_system.dal\\enums\\schedulestatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.dal\\data\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|solutionrelative:clinic_system.dal\\data\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.bll\\interfaces\\ireviewservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|solutionrelative:clinic_system.bll\\interfaces\\ireviewservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.dal\\entities\\cancellationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|solutionrelative:clinic_system.dal\\entities\\cancellationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.dal\\entities\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|solutionrelative:clinic_system.dal\\entities\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.dal\\entities\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|solutionrelative:clinic_system.dal\\entities\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.dal\\entities\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|solutionrelative:clinic_system.dal\\entities\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.dal\\entities\\smartclinic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|solutionrelative:clinic_system.dal\\entities\\smartclinic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.dal\\entities\\specialty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|solutionrelative:clinic_system.dal\\entities\\specialty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.dal\\enums\\cancellationrequeststatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|solutionrelative:clinic_system.dal\\enums\\cancellationrequeststatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.dal\\entities\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|solutionrelative:clinic_system.dal\\entities\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Migrations\\20260622152211_newSeed2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Clinic_system.DAL\\Migrations\\20260622152211_newSeed2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\custom_login\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|solutionrelative:custom_login\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.bll\\interfaces\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|solutionrelative:clinic_system.bll\\interfaces\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\custom_login\\viewmodels\\doctorindexvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|solutionrelative:custom_login\\viewmodels\\doctorindexvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\custom_login\\views\\shared\\_doctorcard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|solutionrelative:custom_login\\views\\shared\\_doctorcard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\custom_login\\views\\doctorsui\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|solutionrelative:custom_login\\views\\doctorsui\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.bll\\dtos\\doctordtos\\doctordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|solutionrelative:clinic_system.bll\\dtos\\doctordtos\\doctordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.bll\\dtos\\reviewsdtos\\createreviewdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|solutionrelative:clinic_system.bll\\dtos\\reviewsdtos\\createreviewdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\custom_login\\controllers\\specialtyuicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|solutionrelative:custom_login\\controllers\\specialtyuicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\custom_login\\views\\specialtiesui\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|solutionrelative:custom_login\\views\\specialtiesui\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Migrations\\20260621112916_Review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Clinic_system.DAL\\Migrations\\20260621112916_Review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Migrations\\20260621112715_Review3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Clinic_system.DAL\\Migrations\\20260621112715_Review3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Migrations\\20260621112448_Review2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Clinic_system.DAL\\Migrations\\20260621112448_Review2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.bll\\dtos\\reviewsdtos\\reviewdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|solutionrelative:clinic_system.bll\\dtos\\reviewsdtos\\reviewdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\custom_login\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|solutionrelative:custom_login\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\custom_login\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|solutionrelative:custom_login\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Migrations\\20260620161325_NewSpecialty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Clinic_system.DAL\\Migrations\\20260620161325_NewSpecialty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.bll\\dtos\\departmentsdtos\\departmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|solutionrelative:clinic_system.bll\\dtos\\departmentsdtos\\departmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.bll\\dtos\\departmentsdtos\\specialtydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|solutionrelative:clinic_system.bll\\dtos\\departmentsdtos\\specialtydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\custom_login\\views\\home\\terms.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|solutionrelative:custom_login\\views\\home\\terms.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\custom_login\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|solutionrelative:custom_login\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\custom_login\\views\\home\\faq.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|solutionrelative:custom_login\\views\\home\\faq.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\custom_login\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|solutionrelative:custom_login\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\custom_login\\views\\shared\\_specialtycard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|solutionrelative:custom_login\\views\\shared\\_specialtycard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\custom_login\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F0C48FA2-EE13-AE9B-5D82-49C102C759B2}|custom_LogIn\\Clinic_System.PL.csproj|solutionrelative:custom_login\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.dal\\repositories\\interfaces\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|solutionrelative:clinic_system.dal\\repositories\\interfaces\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.dal\\repositories\\interfaces\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|solutionrelative:clinic_system.dal\\repositories\\interfaces\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.dal\\enums\\gender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|solutionrelative:clinic_system.dal\\enums\\gender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.dal\\constants\\rolesconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|solutionrelative:clinic_system.dal\\constants\\rolesconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.bll\\helpers\\emailtemplatesconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|solutionrelative:clinic_system.bll\\helpers\\emailtemplatesconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.bll\\helpers\\emailtempletehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|solutionrelative:clinic_system.bll\\helpers\\emailtempletehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.bll\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDC228E-573C-42D3-B87C-28424AA75C78}|Clinic_System.BLL\\Clinic_System.BLL.csproj|solutionrelative:clinic_system.bll\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|d:\\education journey tasks and projects\\depi .net\\identity_projects\\solution1\\clinic_system.dal\\migrations\\20260622154052_newseed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{470614E6-B29E-4280-A06C-80FA5FE5200D}|Clinic_system.DAL\\Clinic_system.DAL.csproj|solutionrelative:clinic_system.dal\\migrations\\20260622154052_newseed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Program.cs",
+              "RelativeDocumentMoniker": "custom_LogIn\\Program.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Program.cs",
+              "RelativeToolTip": "custom_LogIn\\Program.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAQwGsAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T12:30:20.325Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "custom_LogIn\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "custom_LogIn\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAmwIcAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T20:09:37.44Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 97,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "Clinic_System.BLL\\Interfaces\\IAuthService.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "Clinic_System.BLL\\Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T11:19:47.099Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "Clinic_System.BLL\\Services\\AuthService.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Services\\AuthService.cs",
+              "RelativeToolTip": "Clinic_System.BLL\\Services\\AuthService.cs",
+              "ViewState": "AgIAADYBAAAAAAAAAAAAAE4BAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T11:22:52.587Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Response.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Dtos\\Common\\Response.cs",
+              "RelativeDocumentMoniker": "Clinic_System.BLL\\Dtos\\Common\\Response.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Dtos\\Common\\Response.cs",
+              "RelativeToolTip": "Clinic_System.BLL\\Dtos\\Common\\Response.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T11:57:02.407Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Services\\EmailService.cs",
+              "RelativeDocumentMoniker": "Clinic_System.BLL\\Services\\EmailService.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Services\\EmailService.cs",
+              "RelativeToolTip": "Clinic_System.BLL\\Services\\EmailService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwBYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T02:53:25.524Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "EmailTemplateService.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Services\\EmailTemplateService.cs",
+              "RelativeDocumentMoniker": "Clinic_System.BLL\\Services\\EmailTemplateService.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Services\\EmailTemplateService.cs",
+              "RelativeToolTip": "Clinic_System.BLL\\Services\\EmailTemplateService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T23:03:58.158Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ChangeEmailViewModel.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\ViewModels\\ChangeEmailViewModel.cs",
+              "RelativeDocumentMoniker": "custom_LogIn\\ViewModels\\ChangeEmailViewModel.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\ViewModels\\ChangeEmailViewModel.cs",
+              "RelativeToolTip": "custom_LogIn\\ViewModels\\ChangeEmailViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T20:42:05.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Profile.cshtml",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Views\\PatientUi\\Profile.cshtml",
+              "RelativeDocumentMoniker": "custom_LogIn\\Views\\PatientUi\\Profile.cshtml",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Views\\PatientUi\\Profile.cshtml",
+              "RelativeToolTip": "custom_LogIn\\Views\\PatientUi\\Profile.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAABcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-23T20:40:35.132Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IPatientService.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Interfaces\\IPatientService.cs",
+              "RelativeDocumentMoniker": "Clinic_System.BLL\\Interfaces\\IPatientService.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Interfaces\\IPatientService.cs",
+              "RelativeToolTip": "Clinic_System.BLL\\Interfaces\\IPatientService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T20:05:57.464Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PatientUiController.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Controllers\\PatientUiController.cs",
+              "RelativeDocumentMoniker": "custom_LogIn\\Controllers\\PatientUiController.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Controllers\\PatientUiController.cs*",
+              "RelativeToolTip": "custom_LogIn\\Controllers\\PatientUiController.cs*",
+              "ViewState": "AgIAABoAAAAAAAAAAAAUwC8AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T09:40:09.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DoctorsUIController.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Controllers\\DoctorsUIController.cs",
+              "RelativeDocumentMoniker": "custom_LogIn\\Controllers\\DoctorsUIController.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Controllers\\DoctorsUIController.cs",
+              "RelativeToolTip": "custom_LogIn\\Controllers\\DoctorsUIController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA4wEgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T21:53:59.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UpdateProfileViewModel.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\ViewModels\\UpdateProfileViewModel.cs",
+              "RelativeDocumentMoniker": "custom_LogIn\\ViewModels\\UpdateProfileViewModel.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\ViewModels\\UpdateProfileViewModel.cs",
+              "RelativeToolTip": "custom_LogIn\\ViewModels\\UpdateProfileViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T15:30:09.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ChangePasswordVM.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\ViewModels\\ChangePasswordVM.cs",
+              "RelativeDocumentMoniker": "custom_LogIn\\ViewModels\\ChangePasswordVM.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\ViewModels\\ChangePasswordVM.cs",
+              "RelativeToolTip": "custom_LogIn\\ViewModels\\ChangePasswordVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T21:16:43.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PatientService.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Services\\PatientService.cs",
+              "RelativeDocumentMoniker": "Clinic_System.BLL\\Services\\PatientService.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Services\\PatientService.cs",
+              "RelativeToolTip": "Clinic_System.BLL\\Services\\PatientService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T20:08:14.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PaymentService.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Services\\PaymentService.cs",
+              "RelativeDocumentMoniker": "Clinic_System.BLL\\Services\\PaymentService.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Services\\PaymentService.cs",
+              "RelativeToolTip": "Clinic_System.BLL\\Services\\PaymentService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T09:12:04.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "Clinic_system.DAL\\Entities\\User.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Entities\\User.cs",
+              "RelativeToolTip": "Clinic_system.DAL\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T15:52:31.942Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RegisterVM.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\ViewModels\\RegisterVM.cs",
+              "RelativeDocumentMoniker": "custom_LogIn\\ViewModels\\RegisterVM.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\ViewModels\\RegisterVM.cs",
+              "RelativeToolTip": "custom_LogIn\\ViewModels\\RegisterVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T22:57:40.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IEmailTemplateService.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Interfaces\\IEmailTemplateService.cs",
+              "RelativeDocumentMoniker": "Clinic_System.BLL\\Interfaces\\IEmailTemplateService.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Interfaces\\IEmailTemplateService.cs",
+              "RelativeToolTip": "Clinic_System.BLL\\Interfaces\\IEmailTemplateService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T23:03:16.887Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ReviewService.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Services\\ReviewService.cs",
+              "RelativeDocumentMoniker": "Clinic_System.BLL\\Services\\ReviewService.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Services\\ReviewService.cs",
+              "RelativeToolTip": "Clinic_System.BLL\\Services\\ReviewService.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwB4AAABqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T10:34:31.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DepartmentService.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Services\\DepartmentService.cs",
+              "RelativeDocumentMoniker": "Clinic_System.BLL\\Services\\DepartmentService.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Services\\DepartmentService.cs",
+              "RelativeToolTip": "Clinic_System.BLL\\Services\\DepartmentService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwCwAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T11:48:00.49Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DoctorService.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Services\\DoctorService.cs",
+              "RelativeDocumentMoniker": "Clinic_System.BLL\\Services\\DoctorService.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Services\\DoctorService.cs",
+              "RelativeToolTip": "Clinic_System.BLL\\Services\\DoctorService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T19:24:55.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IPaymentService.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Interfaces\\IPaymentService.cs",
+              "RelativeDocumentMoniker": "Clinic_System.BLL\\Interfaces\\IPaymentService.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Interfaces\\IPaymentService.cs",
+              "RelativeToolTip": "Clinic_System.BLL\\Interfaces\\IPaymentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T09:11:42.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ProfileDto.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Dtos\\ProfileDto.cs",
+              "RelativeDocumentMoniker": "Clinic_System.BLL\\Dtos\\ProfileDto.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Dtos\\ProfileDto.cs",
+              "RelativeToolTip": "Clinic_System.BLL\\Dtos\\ProfileDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T15:23:26.366Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "_PatientLayout.cshtml",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Views\\Shared\\_PatientLayout.cshtml",
+              "RelativeDocumentMoniker": "custom_LogIn\\Views\\Shared\\_PatientLayout.cshtml",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Views\\Shared\\_PatientLayout.cshtml",
+              "RelativeToolTip": "custom_LogIn\\Views\\Shared\\_PatientLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAL0BAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-23T12:47:55.462Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Views\\PatientUi\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "custom_LogIn\\Views\\PatientUi\\Dashboard.cshtml",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Views\\PatientUi\\Dashboard.cshtml",
+              "RelativeToolTip": "custom_LogIn\\Views\\PatientUi\\Dashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJQAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-23T12:35:04.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "PaginationParameters.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Dtos\\Common\\PaginationParameters.cs",
+              "RelativeDocumentMoniker": "Clinic_System.BLL\\Dtos\\Common\\PaginationParameters.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Dtos\\Common\\PaginationParameters.cs",
+              "RelativeToolTip": "Clinic_System.BLL\\Dtos\\Common\\PaginationParameters.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T19:34:10Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AppointmentService.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Services\\AppointmentService.cs",
+              "RelativeDocumentMoniker": "Clinic_System.BLL\\Services\\AppointmentService.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Services\\AppointmentService.cs",
+              "RelativeToolTip": "Clinic_System.BLL\\Services\\AppointmentService.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAmwDYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T09:58:37.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AppointmentStatus.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Enums\\AppointmentStatus.cs",
+              "RelativeDocumentMoniker": "Clinic_system.DAL\\Enums\\AppointmentStatus.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Enums\\AppointmentStatus.cs",
+              "RelativeToolTip": "Clinic_system.DAL\\Enums\\AppointmentStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T15:01:32.668Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "PagedResult.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Dtos\\Common\\PagedResult.cs",
+              "RelativeDocumentMoniker": "Clinic_System.BLL\\Dtos\\Common\\PagedResult.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Dtos\\Common\\PagedResult.cs",
+              "RelativeToolTip": "Clinic_System.BLL\\Dtos\\Common\\PagedResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T19:33:17.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "AppointmentDto.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Dtos\\AppointmentDtos\\AppointmentDto.cs",
+              "RelativeDocumentMoniker": "Clinic_System.BLL\\Dtos\\AppointmentDtos\\AppointmentDto.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Dtos\\AppointmentDtos\\AppointmentDto.cs",
+              "RelativeToolTip": "Clinic_System.BLL\\Dtos\\AppointmentDtos\\AppointmentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T11:36:24.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IAppointmentService.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Interfaces\\IAppointmentService.cs",
+              "RelativeDocumentMoniker": "Clinic_System.BLL\\Interfaces\\IAppointmentService.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Interfaces\\IAppointmentService.cs",
+              "RelativeToolTip": "Clinic_System.BLL\\Interfaces\\IAppointmentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T09:58:16.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "_AccountNavbar.cshtml",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Views\\Shared\\_AccountNavbar.cshtml",
+              "RelativeDocumentMoniker": "custom_LogIn\\Views\\Shared\\_AccountNavbar.cshtml",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Views\\Shared\\_AccountNavbar.cshtml",
+              "RelativeToolTip": "custom_LogIn\\Views\\Shared\\_AccountNavbar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJIAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-23T12:40:53.434Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "IDepartmentService.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Interfaces\\IDepartmentService.cs",
+              "RelativeDocumentMoniker": "Clinic_System.BLL\\Interfaces\\IDepartmentService.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Interfaces\\IDepartmentService.cs",
+              "RelativeToolTip": "Clinic_System.BLL\\Interfaces\\IDepartmentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T11:48:24.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "custom_LogIn\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "custom_LogIn\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAMYAAAAAAAAAAAAAAN8AAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-19T12:36:49.322Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "StripePaymentService.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Services\\StripePaymentService.cs",
+              "RelativeDocumentMoniker": "Clinic_System.BLL\\Services\\StripePaymentService.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Services\\StripePaymentService.cs",
+              "RelativeToolTip": "Clinic_System.BLL\\Services\\StripePaymentService.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAYwDwAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T09:14:28.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "IStripePaymentService.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Interfaces\\IStripePaymentService.cs",
+              "RelativeDocumentMoniker": "Clinic_System.BLL\\Interfaces\\IStripePaymentService.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Interfaces\\IStripePaymentService.cs",
+              "RelativeToolTip": "Clinic_System.BLL\\Interfaces\\IStripePaymentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T09:36:24.703Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "custom_LogIn\\Views\\Account\\Register.cshtml",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "custom_LogIn\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAALoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-22T23:16:36.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Entities\\Patient.cs",
+              "RelativeDocumentMoniker": "Clinic_system.DAL\\Entities\\Patient.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Entities\\Patient.cs",
+              "RelativeToolTip": "Clinic_system.DAL\\Entities\\Patient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T14:53:59.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Dtos\\AuthDtos\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "Clinic_System.BLL\\Dtos\\AuthDtos\\RegisterDto.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Dtos\\AuthDtos\\RegisterDto.cs",
+              "RelativeToolTip": "Clinic_System.BLL\\Dtos\\AuthDtos\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T23:28:04.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Fail.cshtml",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Views\\PaymentUI\\Fail.cshtml",
+              "RelativeDocumentMoniker": "custom_LogIn\\Views\\PaymentUI\\Fail.cshtml",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Views\\PaymentUI\\Fail.cshtml",
+              "RelativeToolTip": "custom_LogIn\\Views\\PaymentUI\\Fail.cshtml",
+              "ViewState": "AgIAADgAAAAAAAAAAAAWwEkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-22T22:38:21.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Success.cshtml",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Views\\PaymentUI\\Success.cshtml",
+              "RelativeDocumentMoniker": "custom_LogIn\\Views\\PaymentUI\\Success.cshtml",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Views\\PaymentUI\\Success.cshtml",
+              "RelativeToolTip": "custom_LogIn\\Views\\PaymentUI\\Success.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-22T22:36:36.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "PaymentUIController.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Controllers\\PaymentUIController.cs",
+              "RelativeDocumentMoniker": "custom_LogIn\\Controllers\\PaymentUIController.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Controllers\\PaymentUIController.cs",
+              "RelativeToolTip": "custom_LogIn\\Controllers\\PaymentUIController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T21:40:40.209Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Clinic_system.DAL\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Clinic_system.DAL\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAAAHIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T15:02:57.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Repositories\\Implementation\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "Clinic_system.DAL\\Repositories\\Implementation\\UnitOfWork.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Repositories\\Implementation\\UnitOfWork.cs",
+              "RelativeToolTip": "Clinic_system.DAL\\Repositories\\Implementation\\UnitOfWork.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwCQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T15:57:47.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "PaymentController.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Controllers\\PaymentController.cs",
+              "RelativeDocumentMoniker": "custom_LogIn\\Controllers\\PaymentController.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Controllers\\PaymentController.cs",
+              "RelativeToolTip": "custom_LogIn\\Controllers\\PaymentController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwB8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T09:08:54.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Entities\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Clinic_system.DAL\\Entities\\BaseEntity.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Entities\\BaseEntity.cs",
+              "RelativeToolTip": "Clinic_system.DAL\\Entities\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T14:54:58.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Appointment.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Entities\\Appointment.cs",
+              "RelativeDocumentMoniker": "Clinic_system.DAL\\Entities\\Appointment.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Entities\\Appointment.cs",
+              "RelativeToolTip": "Clinic_system.DAL\\Entities\\Appointment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T14:55:33.703Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Schedule.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Entities\\Schedule.cs",
+              "RelativeDocumentMoniker": "Clinic_system.DAL\\Entities\\Schedule.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Entities\\Schedule.cs",
+              "RelativeToolTip": "Clinic_system.DAL\\Entities\\Schedule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T14:53:46.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Repositories\\Implementation\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "Clinic_system.DAL\\Repositories\\Implementation\\GenericRepository.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Repositories\\Implementation\\GenericRepository.cs",
+              "RelativeToolTip": "Clinic_system.DAL\\Repositories\\Implementation\\GenericRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T15:58:17.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Views\\DoctorsUI\\Details.cshtml",
+              "RelativeDocumentMoniker": "custom_LogIn\\Views\\DoctorsUI\\Details.cshtml",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Views\\DoctorsUI\\Details.cshtml",
+              "RelativeToolTip": "custom_LogIn\\Views\\DoctorsUI\\Details.cshtml",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAiwPgCAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-21T15:26:06.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Doctor.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Entities\\Doctor.cs",
+              "RelativeDocumentMoniker": "Clinic_system.DAL\\Entities\\Doctor.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Entities\\Doctor.cs",
+              "RelativeToolTip": "Clinic_system.DAL\\Entities\\Doctor.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T14:54:24.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Entities\\Payment.cs",
+              "RelativeDocumentMoniker": "Clinic_system.DAL\\Entities\\Payment.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Entities\\Payment.cs",
+              "RelativeToolTip": "Clinic_system.DAL\\Entities\\Payment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T14:53:53.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "PaymentStatus.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Enums\\PaymentStatus.cs",
+              "RelativeDocumentMoniker": "Clinic_system.DAL\\Enums\\PaymentStatus.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Enums\\PaymentStatus.cs",
+              "RelativeToolTip": "Clinic_system.DAL\\Enums\\PaymentStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T15:01:39.569Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "DoctorDetailsDto.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Dtos\\DoctorDTOs\\DoctorDetailsDto.cs",
+              "RelativeDocumentMoniker": "Clinic_System.BLL\\Dtos\\DoctorDTOs\\DoctorDetailsDto.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Dtos\\DoctorDTOs\\DoctorDetailsDto.cs",
+              "RelativeToolTip": "Clinic_System.BLL\\Dtos\\DoctorDTOs\\DoctorDetailsDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T22:36:46.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "ScheduleStatus.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Enums\\ScheduleStatus.cs",
+              "RelativeDocumentMoniker": "Clinic_system.DAL\\Enums\\ScheduleStatus.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Enums\\ScheduleStatus.cs",
+              "RelativeToolTip": "Clinic_system.DAL\\Enums\\ScheduleStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T15:00:25.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "IDoctorService.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Interfaces\\IDoctorService.cs",
+              "RelativeDocumentMoniker": "Clinic_System.BLL\\Interfaces\\IDoctorService.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Interfaces\\IDoctorService.cs",
+              "RelativeToolTip": "Clinic_System.BLL\\Interfaces\\IDoctorService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T19:24:29.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "DbSeeder.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Data\\DbSeeder.cs",
+              "RelativeDocumentMoniker": "Clinic_system.DAL\\Data\\DbSeeder.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Data\\DbSeeder.cs",
+              "RelativeToolTip": "Clinic_system.DAL\\Data\\DbSeeder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0BAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T11:03:14.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "IReviewService.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Interfaces\\IReviewService.cs",
+              "RelativeDocumentMoniker": "Clinic_System.BLL\\Interfaces\\IReviewService.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Interfaces\\IReviewService.cs",
+              "RelativeToolTip": "Clinic_System.BLL\\Interfaces\\IReviewService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T21:56:18.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Contact.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Entities\\Contact.cs",
+              "RelativeDocumentMoniker": "Clinic_system.DAL\\Entities\\Contact.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Entities\\Contact.cs",
+              "RelativeToolTip": "Clinic_system.DAL\\Entities\\Contact.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T14:52:57.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "Review.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Entities\\Review.cs",
+              "RelativeDocumentMoniker": "Clinic_system.DAL\\Entities\\Review.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Entities\\Review.cs",
+              "RelativeToolTip": "Clinic_system.DAL\\Entities\\Review.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T10:36:27.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "Department.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Entities\\Department.cs",
+              "RelativeDocumentMoniker": "Clinic_system.DAL\\Entities\\Department.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Entities\\Department.cs",
+              "RelativeToolTip": "Clinic_system.DAL\\Entities\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T14:54:40.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 98,
+              "Title": "20260622154052_newSeed.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Migrations\\20260622154052_newSeed.cs",
+              "RelativeDocumentMoniker": "Clinic_system.DAL\\Migrations\\20260622154052_newSeed.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Migrations\\20260622154052_newSeed.cs",
+              "RelativeToolTip": "Clinic_system.DAL\\Migrations\\20260622154052_newSeed.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T15:40:52.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "CancellationRequest.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Entities\\CancellationRequest.cs",
+              "RelativeDocumentMoniker": "Clinic_system.DAL\\Entities\\CancellationRequest.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Entities\\CancellationRequest.cs",
+              "RelativeToolTip": "Clinic_system.DAL\\Entities\\CancellationRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T15:05:33.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "SmartClinic.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Entities\\SmartClinic.cs",
+              "RelativeDocumentMoniker": "Clinic_system.DAL\\Entities\\SmartClinic.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Entities\\SmartClinic.cs",
+              "RelativeToolTip": "Clinic_system.DAL\\Entities\\SmartClinic.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T14:53:39.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "Specialty.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Entities\\Specialty.cs",
+              "RelativeDocumentMoniker": "Clinic_system.DAL\\Entities\\Specialty.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Entities\\Specialty.cs",
+              "RelativeToolTip": "Clinic_system.DAL\\Entities\\Specialty.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T12:11:19.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "CancellationRequestStatus.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Enums\\CancellationRequestStatus.cs",
+              "RelativeDocumentMoniker": "Clinic_system.DAL\\Enums\\CancellationRequestStatus.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Enums\\CancellationRequestStatus.cs",
+              "RelativeToolTip": "Clinic_system.DAL\\Enums\\CancellationRequestStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T15:10:32.007Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "Address.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Entities\\Address.cs",
+              "RelativeDocumentMoniker": "Clinic_system.DAL\\Entities\\Address.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Entities\\Address.cs",
+              "RelativeToolTip": "Clinic_system.DAL\\Entities\\Address.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T14:55:46.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "20260622152211_newSeed2.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Migrations\\20260622152211_newSeed2.cs",
+              "RelativeDocumentMoniker": "Clinic_system.DAL\\Migrations\\20260622152211_newSeed2.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Migrations\\20260622152211_newSeed2.cs",
+              "RelativeToolTip": "Clinic_system.DAL\\Migrations\\20260622152211_newSeed2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T15:22:11.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\appsettings.json",
+              "RelativeDocumentMoniker": "custom_LogIn\\appsettings.json",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\appsettings.json",
+              "RelativeToolTip": "custom_LogIn\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-18T15:31:06.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "IEmailService.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Interfaces\\IEmailService.cs",
+              "RelativeDocumentMoniker": "Clinic_System.BLL\\Interfaces\\IEmailService.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Interfaces\\IEmailService.cs",
+              "RelativeToolTip": "Clinic_System.BLL\\Interfaces\\IEmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T02:52:53.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Views\\DoctorsUI\\Index.cshtml",
+              "RelativeDocumentMoniker": "custom_LogIn\\Views\\DoctorsUI\\Index.cshtml",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Views\\DoctorsUI\\Index.cshtml",
+              "RelativeToolTip": "custom_LogIn\\Views\\DoctorsUI\\Index.cshtml",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAAAAMAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-21T10:49:30.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "DoctorIndexVM.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\ViewModels\\DoctorIndexVM.cs",
+              "RelativeDocumentMoniker": "custom_LogIn\\ViewModels\\DoctorIndexVM.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\ViewModels\\DoctorIndexVM.cs",
+              "RelativeToolTip": "custom_LogIn\\ViewModels\\DoctorIndexVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T11:52:16.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "DoctorDto.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Dtos\\DoctorDTOs\\DoctorDto.cs",
+              "RelativeDocumentMoniker": "Clinic_System.BLL\\Dtos\\DoctorDTOs\\DoctorDto.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Dtos\\DoctorDTOs\\DoctorDto.cs",
+              "RelativeToolTip": "Clinic_System.BLL\\Dtos\\DoctorDTOs\\DoctorDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T19:28:59.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "_DoctorCard.cshtml",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Views\\Shared\\_DoctorCard.cshtml",
+              "RelativeDocumentMoniker": "custom_LogIn\\Views\\Shared\\_DoctorCard.cshtml",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Views\\Shared\\_DoctorCard.cshtml",
+              "RelativeToolTip": "custom_LogIn\\Views\\Shared\\_DoctorCard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-21T12:55:39.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "CreateReviewDto.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Dtos\\ReviewsDtos\\CreateReviewDto.cs",
+              "RelativeDocumentMoniker": "Clinic_System.BLL\\Dtos\\ReviewsDtos\\CreateReviewDto.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Dtos\\ReviewsDtos\\CreateReviewDto.cs",
+              "RelativeToolTip": "Clinic_System.BLL\\Dtos\\ReviewsDtos\\CreateReviewDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T21:58:08.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "SpecialtyUIController.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Controllers\\SpecialtyUIController.cs",
+              "RelativeDocumentMoniker": "custom_LogIn\\Controllers\\SpecialtyUIController.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Controllers\\SpecialtyUIController.cs",
+              "RelativeToolTip": "custom_LogIn\\Controllers\\SpecialtyUIController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T11:21:23.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Views\\SpecialtiesUI\\Index.cshtml",
+              "RelativeDocumentMoniker": "custom_LogIn\\Views\\SpecialtiesUI\\Index.cshtml",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Views\\SpecialtiesUI\\Index.cshtml",
+              "RelativeToolTip": "custom_LogIn\\Views\\SpecialtiesUI\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsBAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-20T16:47:27.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "20260621112448_Review2.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Migrations\\20260621112448_Review2.cs",
+              "RelativeDocumentMoniker": "Clinic_system.DAL\\Migrations\\20260621112448_Review2.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Migrations\\20260621112448_Review2.cs",
+              "RelativeToolTip": "Clinic_system.DAL\\Migrations\\20260621112448_Review2.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T11:24:49.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "20260621112715_Review3.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Migrations\\20260621112715_Review3.cs",
+              "RelativeDocumentMoniker": "Clinic_system.DAL\\Migrations\\20260621112715_Review3.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Migrations\\20260621112715_Review3.cs",
+              "RelativeToolTip": "Clinic_system.DAL\\Migrations\\20260621112715_Review3.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T11:27:15.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "20260621112916_Review.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Migrations\\20260621112916_Review.cs",
+              "RelativeDocumentMoniker": "Clinic_system.DAL\\Migrations\\20260621112916_Review.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Migrations\\20260621112916_Review.cs",
+              "RelativeToolTip": "Clinic_system.DAL\\Migrations\\20260621112916_Review.cs",
+              "ViewState": "AgIAAOQBAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T11:29:16.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "ReviewDto.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Dtos\\ReviewsDtos\\ReviewDto.cs",
+              "RelativeDocumentMoniker": "Clinic_System.BLL\\Dtos\\ReviewsDtos\\ReviewDto.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Dtos\\ReviewsDtos\\ReviewDto.cs",
+              "RelativeToolTip": "Clinic_System.BLL\\Dtos\\ReviewsDtos\\ReviewDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T10:31:29.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "custom_LogIn\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "custom_LogIn\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T08:38:18.164Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "DepartmentDto.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Dtos\\DepartmentsDTOs\\DepartmentDto.cs",
+              "RelativeDocumentMoniker": "Clinic_System.BLL\\Dtos\\DepartmentsDTOs\\DepartmentDto.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Dtos\\DepartmentsDTOs\\DepartmentDto.cs",
+              "RelativeToolTip": "Clinic_System.BLL\\Dtos\\DepartmentsDTOs\\DepartmentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T11:40:24.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "custom_LogIn\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "custom_LogIn\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF8BAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-19T12:33:23.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "20260620161325_NewSpecialty.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Migrations\\20260620161325_NewSpecialty.cs",
+              "RelativeDocumentMoniker": "Clinic_system.DAL\\Migrations\\20260620161325_NewSpecialty.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Migrations\\20260620161325_NewSpecialty.cs",
+              "RelativeToolTip": "Clinic_system.DAL\\Migrations\\20260620161325_NewSpecialty.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T16:13:25.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "SpecialtyDto.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Dtos\\DepartmentsDTOs\\SpecialtyDto.cs",
+              "RelativeDocumentMoniker": "Clinic_System.BLL\\Dtos\\DepartmentsDTOs\\SpecialtyDto.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Dtos\\DepartmentsDTOs\\SpecialtyDto.cs",
+              "RelativeToolTip": "Clinic_System.BLL\\Dtos\\DepartmentsDTOs\\SpecialtyDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T12:16:00.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "Terms.cshtml",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Views\\Home\\Terms.cshtml",
+              "RelativeDocumentMoniker": "custom_LogIn\\Views\\Home\\Terms.cshtml",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Views\\Home\\Terms.cshtml",
+              "RelativeToolTip": "custom_LogIn\\Views\\Home\\Terms.cshtml",
+              "ViewState": "AgIAACgAAAAAAAAAAIBJwN8AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-20T10:24:43.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "custom_LogIn\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "custom_LogIn\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-20T10:29:49.83Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "FAQ.cshtml",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Views\\Home\\FAQ.cshtml",
+              "RelativeDocumentMoniker": "custom_LogIn\\Views\\Home\\FAQ.cshtml",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Views\\Home\\FAQ.cshtml",
+              "RelativeToolTip": "custom_LogIn\\Views\\Home\\FAQ.cshtml",
+              "ViewState": "AgIAAJ8AAAAAAAAAAAAAwLgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-20T09:34:54.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "Contact.cshtml",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Views\\Home\\Contact.cshtml",
+              "RelativeDocumentMoniker": "custom_LogIn\\Views\\Home\\Contact.cshtml",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Views\\Home\\Contact.cshtml",
+              "RelativeToolTip": "custom_LogIn\\Views\\Home\\Contact.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-20T09:16:57.055Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Views\\Home\\About.cshtml",
+              "RelativeDocumentMoniker": "custom_LogIn\\Views\\Home\\About.cshtml",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Views\\Home\\About.cshtml",
+              "RelativeToolTip": "custom_LogIn\\Views\\Home\\About.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAIBJwAEAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-20T08:39:54.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "_SpecialtyCard.cshtml",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Views\\Shared\\_SpecialtyCard.cshtml",
+              "RelativeDocumentMoniker": "custom_LogIn\\Views\\Shared\\_SpecialtyCard.cshtml",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\custom_LogIn\\Views\\Shared\\_SpecialtyCard.cshtml",
+              "RelativeToolTip": "custom_LogIn\\Views\\Shared\\_SpecialtyCard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-20T08:29:57.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Repositories\\Interfaces\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "Clinic_system.DAL\\Repositories\\Interfaces\\IUnitOfWork.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Repositories\\Interfaces\\IUnitOfWork.cs",
+              "RelativeToolTip": "Clinic_system.DAL\\Repositories\\Interfaces\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T15:57:35.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "IGenericRepository.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Repositories\\Interfaces\\IGenericRepository.cs",
+              "RelativeDocumentMoniker": "Clinic_system.DAL\\Repositories\\Interfaces\\IGenericRepository.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Repositories\\Interfaces\\IGenericRepository.cs",
+              "RelativeToolTip": "Clinic_system.DAL\\Repositories\\Interfaces\\IGenericRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T15:57:22.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "Gender.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Enums\\Gender.cs",
+              "RelativeDocumentMoniker": "Clinic_system.DAL\\Enums\\Gender.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Enums\\Gender.cs",
+              "RelativeToolTip": "Clinic_system.DAL\\Enums\\Gender.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T15:10:49.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 94,
+              "Title": "RolesConstants.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Constants\\RolesConstants.cs",
+              "RelativeDocumentMoniker": "Clinic_system.DAL\\Constants\\RolesConstants.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_system.DAL\\Constants\\RolesConstants.cs",
+              "RelativeToolTip": "Clinic_system.DAL\\Constants\\RolesConstants.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T22:32:58.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 95,
+              "Title": "EmailTemplatesConstants.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Helpers\\EmailTemplatesConstants.cs",
+              "RelativeDocumentMoniker": "Clinic_System.BLL\\Helpers\\EmailTemplatesConstants.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Helpers\\EmailTemplatesConstants.cs",
+              "RelativeToolTip": "Clinic_System.BLL\\Helpers\\EmailTemplatesConstants.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T00:06:04.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 96,
+              "Title": "EmailTempleteHelper.cs",
+              "DocumentMoniker": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Helpers\\EmailTempleteHelper.cs",
+              "RelativeDocumentMoniker": "Clinic_System.BLL\\Helpers\\EmailTempleteHelper.cs",
+              "ToolTip": "D:\\education journey tasks and projects\\depi .net\\identity_projects\\Solution1\\Clinic_System.BLL\\Helpers\\EmailTempleteHelper.cs",
+              "RelativeToolTip": "Clinic_System.BLL\\Helpers\\EmailTempleteHelper.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAwC0AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T15:25:34.208Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

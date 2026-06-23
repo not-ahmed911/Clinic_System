@@ -1,0 +1,14 @@
+D:\education journey tasks and projects\depi .net\identity_projects\Solution1\Clinic_system.DAL\bin\Debug\net10.0\Clinic_system.DAL.deps.json
+D:\education journey tasks and projects\depi .net\identity_projects\Solution1\Clinic_system.DAL\bin\Debug\net10.0\Clinic_system.DAL.runtimeconfig.json
+D:\education journey tasks and projects\depi .net\identity_projects\Solution1\Clinic_system.DAL\bin\Debug\net10.0\Clinic_system.DAL.dll
+D:\education journey tasks and projects\depi .net\identity_projects\Solution1\Clinic_system.DAL\bin\Debug\net10.0\Clinic_system.DAL.pdb
+D:\education journey tasks and projects\depi .net\identity_projects\Solution1\Clinic_system.DAL\obj\Debug\net10.0\Clinic_system.DAL.csproj.AssemblyReference.cache
+D:\education journey tasks and projects\depi .net\identity_projects\Solution1\Clinic_system.DAL\obj\Debug\net10.0\Clinic_system.DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\education journey tasks and projects\depi .net\identity_projects\Solution1\Clinic_system.DAL\obj\Debug\net10.0\Clinic_system.DAL.AssemblyInfoInputs.cache
+D:\education journey tasks and projects\depi .net\identity_projects\Solution1\Clinic_system.DAL\obj\Debug\net10.0\Clinic_system.DAL.AssemblyInfo.cs
+D:\education journey tasks and projects\depi .net\identity_projects\Solution1\Clinic_system.DAL\obj\Debug\net10.0\Clinic_system.DAL.csproj.CoreCompileInputs.cache
+D:\education journey tasks and projects\depi .net\identity_projects\Solution1\Clinic_system.DAL\obj\Debug\net10.0\Clinic_system.DAL.dll
+D:\education journey tasks and projects\depi .net\identity_projects\Solution1\Clinic_system.DAL\obj\Debug\net10.0\refint\Clinic_system.DAL.dll
+D:\education journey tasks and projects\depi .net\identity_projects\Solution1\Clinic_system.DAL\obj\Debug\net10.0\Clinic_system.DAL.pdb
+D:\education journey tasks and projects\depi .net\identity_projects\Solution1\Clinic_system.DAL\obj\Debug\net10.0\Clinic_system.DAL.genruntimeconfig.cache
+D:\education journey tasks and projects\depi .net\identity_projects\Solution1\Clinic_system.DAL\obj\Debug\net10.0\ref\Clinic_system.DAL.dll

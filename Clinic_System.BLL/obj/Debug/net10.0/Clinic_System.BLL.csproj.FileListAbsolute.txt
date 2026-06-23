@@ -1,0 +1,15 @@
+D:\education journey tasks and projects\depi .net\identity_projects\Solution1\Clinic_System.BLL\bin\Debug\net10.0\Clinic_System.BLL.deps.json
+D:\education journey tasks and projects\depi .net\identity_projects\Solution1\Clinic_System.BLL\bin\Debug\net10.0\Clinic_System.BLL.dll
+D:\education journey tasks and projects\depi .net\identity_projects\Solution1\Clinic_System.BLL\bin\Debug\net10.0\Clinic_System.BLL.pdb
+D:\education journey tasks and projects\depi .net\identity_projects\Solution1\Clinic_System.BLL\bin\Debug\net10.0\Clinic_system.DAL.dll
+D:\education journey tasks and projects\depi .net\identity_projects\Solution1\Clinic_System.BLL\bin\Debug\net10.0\Clinic_system.DAL.pdb
+D:\education journey tasks and projects\depi .net\identity_projects\Solution1\Clinic_System.BLL\obj\Debug\net10.0\Clinic_System.BLL.csproj.AssemblyReference.cache
+D:\education journey tasks and projects\depi .net\identity_projects\Solution1\Clinic_System.BLL\obj\Debug\net10.0\Clinic_System.BLL.GeneratedMSBuildEditorConfig.editorconfig
+D:\education journey tasks and projects\depi .net\identity_projects\Solution1\Clinic_System.BLL\obj\Debug\net10.0\Clinic_System.BLL.AssemblyInfoInputs.cache
+D:\education journey tasks and projects\depi .net\identity_projects\Solution1\Clinic_System.BLL\obj\Debug\net10.0\Clinic_System.BLL.AssemblyInfo.cs
+D:\education journey tasks and projects\depi .net\identity_projects\Solution1\Clinic_System.BLL\obj\Debug\net10.0\Clinic_System.BLL.csproj.CoreCompileInputs.cache
+D:\education journey tasks and projects\depi .net\identity_projects\Solution1\Clinic_System.BLL\obj\Debug\net10.0\Clinic_S.629C4E27.Up2Date
+D:\education journey tasks and projects\depi .net\identity_projects\Solution1\Clinic_System.BLL\obj\Debug\net10.0\Clinic_System.BLL.dll
+D:\education journey tasks and projects\depi .net\identity_projects\Solution1\Clinic_System.BLL\obj\Debug\net10.0\refint\Clinic_System.BLL.dll
+D:\education journey tasks and projects\depi .net\identity_projects\Solution1\Clinic_System.BLL\obj\Debug\net10.0\Clinic_System.BLL.pdb
+D:\education journey tasks and projects\depi .net\identity_projects\Solution1\Clinic_System.BLL\obj\Debug\net10.0\ref\Clinic_System.BLL.dll

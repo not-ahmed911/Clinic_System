@@ -1,0 +1,371 @@
+﻿@model UpdateProfileViewModel
+@{
+    Layout = "_PatientLayout";
+    ViewData["Title"] = "Profile";
+    var changePasswordModel = new ChangePasswordVM();
+    var changeEmailModel = new ChangeEmailViewModel();
+
+    // استخراج الحرف الأول من اسم المستخدم
+    var firstName = !string.IsNullOrWhiteSpace(User.Identity?.Name)
+        ? User.Identity.Name.Split(' ')[0]
+        : "Guest";
+}
+
+@section Styles {
+    <style>
+        .profile-avatar {
+            width: 120px;
+            height: 120px;
+            border-radius: 9999px;
+            background: oklch(var(--p));
+            color: oklch(var(--pc));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 900;
+            font-size: 3rem;
+            box-shadow: 0 8px 32px -8px oklch(var(--p)/0.3);
+            flex-shrink: 0;
+            margin: 0 auto;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .profile-avatar:hover {
+            transform: scale(1.05);
+            box-shadow: 0 12px 40px -8px oklch(var(--p)/0.4);
+        }
+        .profile-section {
+            background: rgba(255,255,255,0.45);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255,255,255,0.15);
+            border-radius: 1.5rem;
+            padding: 1.5rem;
+        }
+        [data-theme="night"] .profile-section,
+        [data-theme="dracula"] .profile-section {
+            background: rgba(17,24,39,0.45);
+            border: 1px solid rgba(255,255,255,0.08);
+        }
+        .section-title {
+            font-size: 1rem;
+            font-weight: 700;
+            padding-bottom: 0.75rem;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            margin-bottom: 1.25rem;
+        }
+        .input-custom {
+            background: rgba(255,255,255,0.3) !important;
+            border-color: rgba(255,255,255,0.15) !important;
+            transition: all 0.2s ease;
+        }
+        [data-theme="night"] .input-custom,
+        [data-theme="dracula"] .input-custom {
+            background: rgba(17,24,39,0.3) !important;
+            border-color: rgba(255,255,255,0.08) !important;
+        }
+        .input-custom:focus {
+            border-color: oklch(var(--p)) !important;
+            box-shadow: 0 0 0 2px oklch(var(--p)/0.2) !important;
+        }
+        .tab-btn {
+            transition: all 0.2s ease;
+            border-radius: 0.75rem;
+            padding: 0.5rem 1.25rem;
+            font-weight: 600;
+            cursor: pointer;
+            border: 1px solid transparent;
+            background: transparent;
+            color: oklch(var(--bc)/0.5);
+        }
+        .tab-btn:hover {
+            background: oklch(var(--p)/0.08);
+            color: oklch(var(--p));
+        }
+        .tab-btn.active {
+            background: oklch(var(--p));
+            color: oklch(var(--pc));
+            box-shadow: 0 4px 16px -4px oklch(var(--p)/0.3);
+        }
+        .tab-content {
+            display: none;
+            animation: fadeIn 0.3s ease;
+        }
+        .tab-content.active {
+            display: block;
+        }
+        @@keyframes fadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .email-display {
+            display: inline-block;
+            background: oklch(var(--p)/0.08);
+            padding: 0.25rem 1rem;
+            border-radius: 9999px;
+            font-family: monospace;
+            font-size: 0.9rem;
+            color: oklch(var(--p));
+            border: 1px solid oklch(var(--p)/0.15);
+        }
+        .patient-name-display {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: oklch(var(--p));
+        }
+        .patient-role-badge {
+            background: oklch(var(--p)/0.1);
+            color: oklch(var(--p));
+            padding: 0.15rem 0.75rem;
+            border-radius: 9999px;
+            font-size: 0.7rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            border: 1px solid oklch(var(--p)/0.15);
+        }
+    </style>
+}
+
+<div class="space-y-6">
+
+    <!-- ===== HEADER مع اسم المريض ===== -->
+    <div class="flex flex-wrap items-center justify-between gap-4">
+        <div>
+            <h1 class="text-2xl font-bold tracking-tight">
+                👤 <span class="patient-name-display">@firstName</span>
+            </h1>
+            <p class="text-sm text-base-content/60">
+                Manage your personal information and account settings.
+            </p>
+        </div>
+        <span class="badge badge-primary badge-sm font-medium px-4 py-2 shadow-sm shadow-primary/20">
+            @User.Identity?.Name
+        </span>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+
+        <!-- ===== LEFT COLUMN: Avatar & Patient Info ===== -->
+        <div class="profile-section space-y-4 text-center">
+            <!-- Avatar -->
+            <div class="profile-avatar">
+                @(User.Identity?.Name![0])
+            </div>
+            <!-- اسم المريض كامل -->
+            <div>
+                <h3 class="text-xl font-bold">@Model.FullName</h3>
+                <div class="flex items-center justify-center gap-2 mt-1">
+                    <span class="text-sm opacity-50">@User.Identity?.Name</span>
+                    <span class="patient-role-badge">Patient</span>
+                </div>
+            </div>
+
+            <div class="divider"></div>
+            <div class="space-y-2 text-left text-sm">
+                <div class="flex justify-between">
+                    <span class="opacity-50">Account Status</span>
+                    <span class="badge badge-success badge-sm font-medium">✅ Verified</span>
+                </div>
+                <div class="flex justify-between">
+                    <span class="opacity-50">Date of Birth</span>
+                    <span>@Model.DateOfBirth.ToString("MMM dd, yyyy")</span>
+                </div>
+                <div class="flex justify-between">
+                    <span class="opacity-50">Age</span>
+                    <span>@(DateTime.Now.Year - Model.DateOfBirth.Year) years</span>
+                </div>
+                <div class="flex justify-between">
+                    <span class="opacity-50">Member Since</span>
+                    <span>2026</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== RIGHT COLUMN: Tabs ===== -->
+        <div class="lg:col-span-2">
+
+            <!-- Tabs -->
+            <div class="flex flex-wrap gap-2 mb-6">
+                <button class="tab-btn active" data-tab="personal" onclick="switchTab('personal')">
+                    👤 Personal Info
+                </button>
+                <button class="tab-btn" data-tab="password" onclick="switchTab('password')">
+                    🔒 Change Password
+                </button>
+                <button class="tab-btn" data-tab="email" onclick="switchTab('email')">
+                    ✉️ Change Email
+                </button>
+            </div>
+
+            <!-- ====== TAB 1: PERSONAL INFO ====== -->
+            <div id="tab-personal" class="tab-content active profile-section">
+                <h2 class="section-title">Personal Information</h2>
+
+                @if (TempData["Success"] != null)
+                {
+                    <div class="alert alert-success rounded-xl text-sm mb-4 shadow-sm border border-success/20">
+                        <span>✅ @TempData["Success"]</span>
+                    </div>
+                }
+
+                <form asp-action="Profile" method="post" class="space-y-4">
+                    @Html.AntiForgeryToken()
+
+                    <div class="form-control">
+                        <label class="label font-medium text-sm">Full Name</label>
+                        <input asp-for="FullName" type="text"
+                               class="input input-bordered rounded-xl input-custom w-full"
+                               placeholder="Enter your full name" />
+                        <span asp-validation-for="FullName" class="text-error text-xs mt-1"></span>
+                    </div>
+
+                    <div class="form-control">
+                        <label class="label font-medium text-sm">Date of Birth</label>
+                        <input asp-for="DateOfBirth" type="date"
+                               class="input input-bordered rounded-xl input-custom w-full" />
+                        <span asp-validation-for="DateOfBirth" class="text-error text-xs mt-1"></span>
+                        <span class="text-xs opacity-40 mt-1">You must be at least 18 years old.</span>
+                    </div>
+
+                    <div class="form-control">
+                        <label class="label font-medium text-sm">Medical History</label>
+                        <textarea asp-for="MedicalHistory" rows="4"
+                                  class="textarea textarea-bordered rounded-xl input-custom w-full min-h-[100px]"
+                                  placeholder="Allergies, chronic conditions, current medications..."></textarea>
+                        <span asp-validation-for="MedicalHistory" class="text-error text-xs mt-1"></span>
+                        <span class="text-xs opacity-40 mt-1">Optional - Helps personalize your healthcare.</span>
+                    </div>
+
+                    <div class="flex gap-3 pt-2">
+                        <button type="submit" class="btn btn-primary btn-sm rounded-full px-6 shadow-sm shadow-primary/20 hover:shadow-primary/30 transition-all duration-200">
+                            💾 Save Changes
+                        </button>
+                        <a asp-action="Dashboard" class="btn btn-ghost btn-sm rounded-full px-6">Cancel</a>
+                    </div>
+                </form>
+            </div>
+
+            <!-- ====== TAB 2: CHANGE PASSWORD ====== -->
+            <div id="tab-password" class="tab-content profile-section">
+                <h2 class="section-title">Change Password</h2>
+
+                <form asp-action="ChangePassword" method="post" class="space-y-4">
+                    @Html.AntiForgeryToken()
+
+                    <div class="form-control">
+                        <label class="label font-medium text-sm">Current Password</label>
+                        <input asp-for="@changePasswordModel.CurrentPassword" type="password"
+                               class="input input-bordered rounded-xl input-custom w-full"
+                               placeholder="Enter current password" />
+                        <span asp-validation-for="@changePasswordModel.CurrentPassword" class="text-error text-xs mt-1"></span>
+                    </div>
+
+                    <div class="form-control">
+                        <label class="label font-medium text-sm">New Password</label>
+                        <input asp-for="@changePasswordModel.NewPassword" type="password"
+                               class="input input-bordered rounded-xl input-custom w-full"
+                               placeholder="Enter new password (min 8 characters)" />
+                        <span asp-validation-for="@changePasswordModel.NewPassword" class="text-error text-xs mt-1"></span>
+                    </div>
+
+                    <div class="form-control">
+                        <label class="label font-medium text-sm">Confirm New Password</label>
+                        <input asp-for="@changePasswordModel.ConfirmNewPassword" type="password"
+                               class="input input-bordered rounded-xl input-custom w-full"
+                               placeholder="Re-enter new password" />
+                        <span asp-validation-for="@changePasswordModel.ConfirmNewPassword" class="text-error text-xs mt-1"></span>
+                    </div>
+
+                    <div class="flex gap-3 pt-2">
+                        <button type="submit" class="btn btn-primary btn-sm rounded-full px-6 shadow-sm shadow-primary/20 hover:shadow-primary/30 transition-all duration-200">
+                            🔒 Update Password
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- ====== TAB 3: CHANGE EMAIL ====== -->
+            <div id="tab-email" class="tab-content profile-section">
+                <h2 class="section-title">Change Email Address</h2>
+
+                <div class="alert alert-info rounded-xl text-sm mb-4 shadow-sm border border-info/20">
+                    <span>ℹ️ You will receive a confirmation email at your new address.</span>
+                </div>
+
+                <div class="flex items-center gap-2 mb-4 p-3 bg-base-200/30 rounded-xl border border-base-200/50">
+                    <span class="opacity-50 font-medium text-sm">Current Email:</span>
+                    <span class="email-display">@Model.Email</span>
+                </div>
+
+                <form asp-action="ChangeEmail" method="post" class="space-y-4">
+                    @Html.AntiForgeryToken()
+
+                    <div class="form-control">
+                        <label class="label font-medium text-sm">New Email Address</label>
+                        <input asp-for="@changeEmailModel.NewEmail" type="email"
+                               class="input input-bordered rounded-xl input-custom w-full"
+                               placeholder="Enter new email address" />
+                        <span asp-validation-for="@changeEmailModel.NewEmail" class="text-error text-xs mt-1"></span>
+                    </div>
+
+                    <div class="flex gap-3 pt-2">
+                        <button type="submit" class="btn btn-primary btn-sm rounded-full px-6 shadow-sm shadow-primary/20 hover:shadow-primary/30 transition-all duration-200">
+                            ✉️ Update Email
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+
+    <script>
+        function switchTab(tabName) {
+            document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+            document.querySelectorAll('.tab-content').forEach(content => content.classList.remove('active'));
+
+            document.querySelector(`.tab-btn[data-tab="${tabName}"]`).classList.add('active');
+            document.getElementById(`tab-${tabName}`).classList.add('active');
+        }
+
+        document.addEventListener('DOMContentLoaded', function() {
+            const hasError = document.querySelector('.text-error');
+            if (hasError) {
+                const errorContainer = hasError.closest('.tab-content');
+                if (errorContainer) {
+                    const tabId = errorContainer.id.replace('tab-', '');
+                    switchTab(tabId);
+                }
+            }
+
+            const dobInput = document.querySelector('input[name="DateOfBirth"]');
+            if (dobInput) {
+                dobInput.addEventListener('change', function() {
+                    const birthDate = new Date(this.value);
+                    const today = new Date();
+                    let age = today.getFullYear() - birthDate.getFullYear();
+                    const m = today.getMonth() - birthDate.getMonth();
+                    if (m < 0 || (m === 0 && today.getDate() < birthDate.getDate())) {
+                        age--;
+                    }
+                    if (age < 18 && this.value) {
+                        this.classList.add('border-error');
+                        const errorSpan = this.closest('.form-control').querySelector('.text-error');
+                        if (errorSpan) {
+                            errorSpan.textContent = 'You must be at least 18 years old.';
+                        }
+                    } else {
+                        this.classList.remove('border-error');
+                        const errorSpan = this.closest('.form-control').querySelector('.text-error');
+                        if (errorSpan) {
+                            errorSpan.textContent = '';
+                        }
+                    }
+                });
+            }
+        });
+    </script>
+}
